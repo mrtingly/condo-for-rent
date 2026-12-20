@@ -1,2 +1,11 @@
-# condo-for-rent
-Chateau In Town Pinklao–Siriraj | Condo rental listing
+# Chateau In Town Pinklao–Siriraj | ให้เช่าคอนโด
+
+ประกาศค่าเช่าคอนโดพร้อมอยู่โดยเจ้าของห้อง
+
+- ขนาด 29 ตร.ม. เลี้ยงสัตว์ได้ มีเตียงเสริม
+- 6 เดือน: 14,000 บาท/เดือน; 1 ปีขึ้นไป: 13,000 บาท/เดือน
+- เว็บไซต์: [index.html](index.html)
+
+ภาพห้องจริงและ QR Code จากเจ้าของอยู่ใน `assets/` ข้อมูลสถานที่อ้างอิง [CMC](https://www.cmc.co.th/chateau-pinklao/) และ [VBeyond](https://www.vbeyond.co.th/condo/chaaotw-inthaawn-pineklaa-siriraach) โดยไม่มีการรับรองระยะทาง เวลาเดินทาง รอบรถ หรือสต๊อกสินค้า
+
+เว็บไซต์สแตติก ไม่ใช้ฐานข้อมูล ไม่เก็บข้อมูลผู้เข้าชม ระบบค้นหาสินค้ายังไม่อยู่ในขอบเขต
